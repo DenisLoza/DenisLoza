@@ -1,15 +1,25 @@
-<h1 align="center">Hi there, I'm Denis Loza
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
-<h4>I'm a Full stack developer interested in developing TypeScript and Node.js, C#, Python, SQL, React.<h4>
-<h4>My SKILLS:</h4>
+# Denis Loza
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-</br>
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DenisLoza)](https://github.com/anuraghazra/github-readme-stats)
-</br>
-***
-📫 How to reach me? Please, send e-mail to denisloza.git@gmail.com
+**AI integration · DevOps · infrastructure** — I run a real company's IT stack (Proxmox, Linux, Docker,
+1C ERP, Bitrix24) and automate it with AI agents.
+
+### What I work on
+- **AI agents in real infrastructure** — scheduled checks, documentation, routine automation — with
+  human approval where it matters.
+- **DevOps in practice** — CI/CD, backup verification and documentation around my own live projects.
+- **K2DevOps** — I write about the road from sysadmin to DevOps: [denisloza.com](https://denisloza.com)
+
+### Now
+- [k2devops-site](https://github.com/DenisLoza/k2devops-site) — source of denisloza.com: WordPress theme,
+  article sources (RU + EN), build and deploy tools.
+
+### Earlier
+- React / TypeScript learning projects (2021–2023): [SocialXXI](https://github.com/DenisLoza/SocialXXI) ·
+  [profile_front-back](https://github.com/DenisLoza/profile_front-back) ·
+  [frontend-project-lvl2](https://github.com/DenisLoza/frontend-project-lvl2)
+
+### Tech
+Proxmox VE · Linux · Windows Server · Docker · Git · Bash · Python · Nginx · 1C ERP · Bitrix24 · AI agents
+
+### Find me
+[denisloza.com](https://denisloza.com) · [LinkedIn](https://www.linkedin.com/in/denis-loza/) · denisloza.git@gmail.com
