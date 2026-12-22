@@ -1,13 +1,14 @@
 # Denis Loza
 
-**AI integration · DevOps · infrastructure** — I run a real company's IT stack (Proxmox, Linux, Docker,
-1C ERP, Bitrix24) and automate it with AI agents.
+**DevOps engineer · AI integration** — I run the IT infrastructure of a 150-person manufacturing company
+(Proxmox, Linux, Docker, 1C ERP, Bitrix24) and implement AI agents to automate it.
 
 ### What I work on
 - **AI agents in real infrastructure** — scheduled checks, documentation, routine automation — with
   human approval where it matters.
-- **DevOps in practice** — CI/CD, backup verification and documentation around my own live projects.
-- **K2DevOps** — I write about the road from sysadmin to DevOps: [denisloza.com](https://denisloza.com)
+- **DevOps in practice** — Linux and Proxmox infrastructure, Docker, backup and recovery, CI/CD,
+  documentation.
+- **K2DevOps** — I write about DevOps practice and AI adoption at the enterprise: [denisloza.com](https://denisloza.com)
 
 ### Now
 - [k2devops-site](https://github.com/DenisLoza/k2devops-site) — source of denisloza.com: WordPress theme,
